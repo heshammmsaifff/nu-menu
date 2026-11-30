@@ -225,11 +225,8 @@ export default function Home() {
 
                   <a
                     href={`tel:+2${phoneNumber}`}
-                    onClick={(e) => {
-                      // iOS (especially in-app browsers) sometimes ignores tel: anchors inside animated modals
-                      e.preventDefault();
-                      window.location.href = `tel:+2${phoneNumber}`;
-                    }}
+                    target="_top"
+                    rel="noopener"
                     className="flex items-center justify-between w-full p-4 rounded-2xl bg-white/5 hover:bg-[#e2ba5b]/20 border border-white/10 transition-all"
                   >
                     <p className="text-white font-medium">{phoneNumber}</p>
