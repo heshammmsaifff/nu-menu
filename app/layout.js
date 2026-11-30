@@ -22,6 +22,7 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "nu",
   description: "nu Menu",
+  formatDetection: { telephone: false },
 };
 
 export default function RootLayout({ children }) {
